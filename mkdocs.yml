@@ -1,0 +1,34 @@
+site_name: Mi Proyecto de Documentación
+site_description: Documentación técnica generada con MkDocs y Material Theme
+site_author: Erika Sofía Hernández Cortez
+
+theme:
+  name: material
+  logo: img/logo.png
+  favicon: img/logo.png
+  language: es
+  palette:
+    primary: deep purple
+    accent: light blue
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - toc.integrate
+    - search.suggest
+
+nav:
+  - Inicio: index.md
+  - Acerca de: about.md
+  - Guía de usuario:
+      - Primeros pasos: user-guide/getting-started.md
+      - Configuración: user-guide/configuration.md
+
+plugins:
+  - search
+
+markdown_extensions:
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - admonition
+  - toc:
+      permalink: true

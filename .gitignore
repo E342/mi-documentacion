@@ -1,0 +1,9 @@
+# Entorno virtual
+.venv/
+
+# Sitio generado por MkDocs
+site/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
